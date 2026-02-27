@@ -1,0 +1,2 @@
+# Kendall-County-IL-Property-Tax-Appeal-Services---Cut-My-Tax
+Reduce your Kendall County IL property tax with expert Kendall County assessment appeal support. Trusted Kendall County property tax service helping homeowners and commercial owners lower Kendall County taxes through professional tax reduction service in Illinois. Visit https://www.cutmytaxes.com/illinois/kendall-county-assessment-appeal/
